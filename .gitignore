@@ -1,5 +1,6 @@
 # KiCad auto-generated / per-user files
 *-backups/
+*.history/
 *.kicad_prl
 *.kicad_sch-bak
 *.kicad_pcb-bak
